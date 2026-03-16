@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="r20z2/r20z2.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+  <Project Path="r20z4/r20z4.csproj" />
+</Solution>

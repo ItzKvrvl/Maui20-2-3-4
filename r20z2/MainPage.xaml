@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="r20z2.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout x:Name="Vertical"
+            Padding="30,0"
+            Spacing="25">
+            <Image x:Name="MainImg"
+                Source="dotnet_bot.png"
+                HeightRequest="200"
+                Aspect="AspectFit"
+                HorizontalOptions="Center"/>
+            <Label x:Name="MainAspect" Text="Aktualny stan: AspectFit" HorizontalOptions="Center"/>
+            <ImageButton Source="click.png"
+                HeightRequest="100"
+                Clicked="ImageButton_Clicked"/>
+            
+            <Image HeightRequest="200" x:Name="UrlImg">
+                <Image.Source>
+                    <UriImageSource Uri="https://wykop.pl/cdn/c3201142/comment_xCyDepHr3dOkAypqcKfXAIkzAjIGXFih.jpg"
+                       CacheValidity="7:00:00:00"/>
+                </Image.Source>
+            </Image>
+            <Label x:Name="IsUrlImgLoaded" Text="zdjecie sie laduje" HorizontalOptions="Center"/>
+
+            <Image Source="giphy.gif" IsAnimationPlaying="True" HeightRequest="200"/>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
